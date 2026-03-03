@@ -41,3 +41,6 @@ target_link_libraries(ConcurrentHashMapTest
 
 enable_testing()
 add_test(NAME ConcurrentHashMapTest COMMAND ConcurrentHashMapTest)
+
+add_executable(benchmark benchmarks/benchmark.cpp)
+target_link_libraries(benchmark pthread)
